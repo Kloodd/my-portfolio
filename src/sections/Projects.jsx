@@ -18,7 +18,7 @@ export default function Projects() {
     }, []);
     return (
         <div id="project" className="scroll-mt-25 max-w-2xl mx-auto mt-80 mb-80 flex flex-col justify-center items-center">
-            <h1 className="mt-4 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">PROJECTS</h1>
+            <h1 className="mt-4 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent uppercase">projects</h1>
             <div className="p-8">
                 <div className="overflow-hidden max-w-5xl w-full mx-auto flex flex-col justify-center items-center rounded-xl">
                     <div className="relative overflow-hidden z-0 bg-zinc-900">
@@ -46,7 +46,7 @@ export default function Projects() {
                         </div>
 
                         <div className="flex flex-col justify-center items-center p-8">
-                            <p className="font-semibold">Dental Management System - Web Application</p>
+                            <p className="font-semibold text-center">Dental Management System - Web Application</p>
                             <ul className="grid grid-cols-2 text-center">
                                 <li className="transition ease-in-out hover:-translate-y-1 hover:scale-110 bg-zinc-800 p-2 m-2 rounded-lg select-none">
                                     PHP

@@ -38,7 +38,7 @@ const frameworkLibraries = [
 function AboutMe() {
     return (
         <div id="aboutme" className="scroll-mt-10 max-w-4xl mx-auto flex flex-col items-center">
-            <h1 className="mt-10 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">ABOUT ME</h1>
+            <h1 className="mt-10 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent uppercase">about me</h1>
             <p className="px-5 mt-4 text-sm md:text-base text-center">
                 Enthusiastic and adaptable IT graduate with a strong foundational knowledge in programming. Committed to
                 continuous learning and possesses a strong growth mindset. Eager to apply hands-on experience gained

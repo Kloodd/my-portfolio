@@ -1,7 +1,7 @@
 function Contact() {
     return (
-        <div id="contact" className="scroll-mb-96 max-w-4xl mx-auto pb-60 md:pb-50 flex flex-col justify-center items-center">
-            <h1 className="mb-4 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">CONTACT</h1>
+        <div id="contact" className="scroll-mt-16 max-w-4xl mx-auto pb-60 md:pb-50 flex flex-col justify-center items-center">
+            <h1 className="mb-4 text-4xl md:text-6xl font-bold bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent uppercase">contact</h1>
             <form action="" className="space-y-5 w-full px-4">
                 <div>
                     <input type="text" className="p-2 w-full bg-zinc-900 rounded-xl" placeholder="sample" />

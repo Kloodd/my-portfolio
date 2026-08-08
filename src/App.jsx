@@ -1,4 +1,4 @@
-import Navbar from "./sections/Navbar"
+import Navbar from "./components/Navbar"
 import Hero from "./sections/Hero"
 import AboutMe from "./sections/AboutMe"
 import Projects from "./sections/Projects"
