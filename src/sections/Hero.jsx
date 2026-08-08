@@ -6,7 +6,7 @@ function Hero() {
             <div className="flex flex-col-reverse md:flex-row justify-between items-center">
                 <div className="flex flex-col items-center">
                     <h1 className="mt-4 text-2xl md:text-6xl bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">Hello!</h1>
-                    <h1 className="mt-4 text-2xl md:text-4xl bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">I'm Rain Claude Santos.</h1>
+                    <h1 className="mt-4 text-2xl md:text-4xl mb:text-center bg-linear-to-b from-white via-zinc-200 to-zinc-600 bg-clip-text text-transparent">I'm Rain Claude Santos.</h1>
                     <p className="mt-4">An aspiring web developer.</p>
                     <a href="https://www.linkedin.com/in/rain-claude-santos-840706349" className="m-8 relative inline-block group" title="LinkedIn">
                         <div className="absolute inset-1 bg-white rounded-sm" />
